@@ -197,9 +197,9 @@ Fazer o JavaScript do frontend enviar os dados para um backend, que ficará resp
 
 #### Próximos passos
 
-- Executar o script `Schema.sql` e verificar se a estrutura do banco de dados é criada corretamente.
 - Realizar testes de integridade, inserindo registros válidos e inválidos no MySQL.
 - Verificar se as restrições e relacionamentos definidos na modelagem estão funcionando conforme esperado.
+- Desenvolver triggers e procedures (Novo requisito acadêmico)
 
 ---
 

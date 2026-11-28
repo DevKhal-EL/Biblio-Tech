@@ -114,11 +114,7 @@ Após a integração, foi definida uma organização de branches para dar contin
 | Branch | Finalidade |
 |---|---|
 | `main` | Manter a versão estável e integrada do projeto. |
-| `dev` | Concentrar o desenvolvimento compartilhado e a integração das funcionalidades. |
 | `integration/biblioteca-bd` | Preservar o processo de integração dos históricos originais. |
-| `archive/*` | Manter referências aos estados anteriores dos repositórios. |
-
-A branch `dev` será utilizada para integrar as alterações realizadas pelos desenvolvedores antes de sua incorporação à `main`.
 
 Branches específicas poderão ser criadas para implementar funcionalidades ou realizar alterações isoladas.
 
@@ -134,15 +130,6 @@ Ainda existem atividades de organização, documentação, revisão e validaçã
 - Preservação dos commits relevantes dos dois repositórios.
 - Criação da branch de integração.
 - Definição da organização de branches para continuidade do desenvolvimento.
-
-### Atividades pendentes
-
-- Finalizar a organização dos arquivos e diretórios.
-- Resolver e consolidar a documentação dos READMEs.
-- Revisar a configuração de dependências e arquivos ignorados pelo Git.
-- Revisar a estrutura do banco de dados e os scripts SQL.
-- Revisar a conexão entre backend e banco de dados.
-- Validar a estrutura reorganizada antes de incorporá-la à versão principal.
 
 ## 8. Considerações Finais
 

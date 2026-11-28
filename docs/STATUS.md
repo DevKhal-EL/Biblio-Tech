@@ -6,19 +6,22 @@ Breve descrição da situação atual do projeto, indicando em qual etapa do des
 
 ## 2. Funcionalidades e Planejamento
 
-### Concluídas
+### Pendentes
 
-- Front-End
-- Modelagem de dados
-- Script SQL para a base de dados
+- Correção css logo "Sair"
+- Reformulação do front-end para modernizar e adicionar interatividade com ui.js
+- Implementação da lógica back-end (CRUD) com base na modelagem de dados
+- Novo requisito para avaliação: Implementar triggers e procedures 
 
 ### Em desenvolvimento
 
 - Revisão e documentação das especificações do projeto para a atualização da forma de armazenamento e persistência de dos dados
 
-### Pendentes
+### Concluídas
 
-- 
+- Front-End v1
+- Modelagem de dados
+- Script SQL para a base de dados
 
 ## 3. Banco de Dados
 

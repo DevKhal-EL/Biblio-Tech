@@ -1,0 +1,60 @@
+# ADR-008 — Fluxo de trabalho com pull requests e aprovação obrigatória na branch `main`
+
+## Status
+
+Aceita.
+
+## Data
+
+29/11/2026
+
+## Contexto
+
+O projeto utilizava a branch `dev` como espaço de desenvolvimento compartilhado. Os dois integrantes faziam alterações diretamente nela, sem revisão formal. A verificação consistia em um integrante executar o projeto localmente para conferir o que o outro havia feito e, depois, integrar o resultado à `main`.
+
+Esse fluxo gerou problemas:
+
+- Trabalho simultâneo na mesma branch, sem que um integrante soubesse o que o outro estava alterando.
+- Conflitos frequentes entre alterações.
+- Ausência de revisão de código antes da integração.
+- Falta de clareza sobre o papel da `dev`, o que tornava o processo confuso e pouco aderente às práticas profissionais de versionamento.
+
+Após estudar o funcionamento de pull requests e da colaboração no GitHub, a equipe decidiu adotar um fluxo com revisão obrigatória.
+
+## Decisão
+
+Adotar o seguinte modelo de branches:
+
+- `main`: branch estável do projeto, que contém apenas código revisado e aprovado. Nenhum desenvolvimento é feito diretamente nela.
+- Branches de tarefa: cada tarefa é desenvolvida em uma branch própria, criada a partir da `main` atualizada, com prefixo que indique o tipo de trabalho (`feat/`, `fix/`, `docs/`, `style/`, `refactor/`, `chore/`). Exemplo: `feat/crud-cadastro-usuarios`.
+- `integration/biblioteca-bd`: branch utilizada para consolidar o histórico dos repositórios originais.
+
+A integração à `main` ocorre exclusivamente por pull request, que deve ser aprovado pelo outro integrante antes do merge. A regra é aplicada por um ruleset do GitHub na `main`, que exige pull request e ao menos uma aprovação.
+
+## Consequências
+
+### Positivas
+
+- A `main` permanece estável e contém apenas código revisado.
+- Cada tarefa fica isolada em uma branch, o que reduz conflitos e deixa claro quem está trabalhando em quê.
+- Toda alteração é revisada por outra pessoa antes da integração.
+- O histórico fica mais organizado, com pull requests associados a cada tarefa.
+
+### Negativas e cuidados
+
+- Todo trabalho exige abrir um pull request e aguardar revisão, o que acrescenta uma etapa ao fluxo.
+- Tarefas que dependem de outra ainda não integrada exigem aguardar o merge ou empilhar pull requests.
+- A proteção depende da configuração correta do ruleset (alvo na `main`, status **Active**, lista de bypass vazia).
+
+## Alternativas consideradas
+
+- **Manter a branch `dev`**: rejeitada, pois mantinha o desenvolvimento compartilhado na mesma branch e sem revisão.
+- **Git Flow completo** (`main`, `dev`, `release`, `hotfix`): rejeitada por ser excessivamente complexa para uma equipe de duas pessoas.
+- **Commits diretos na `main`**: rejeitada por eliminar qualquer revisão e comprometer a estabilidade da versão principal.
+
+## Referências
+
+- [COLLABORATION.md](../../COLLABORATION.md)
+- Branch `main`
+- Branch `integration/biblioteca-bd`
+

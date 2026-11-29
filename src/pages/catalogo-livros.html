@@ -3,125 +3,81 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Biblio-Tech - Catálogo de Livros</title>
+    <meta name="theme-color" content="#ffffff">
+    <title>Catálogo de livros | Biblio-Tech</title>
     <link rel="stylesheet" href="../style.css">
 </head>
 <body>
     <div class="container-principal">
-        <!-- Header -->
-        <header class="header">
-            <div class="header-content">
-                <div class="logo">
-                    <span class="logo-icon">📚</span>
-                    <h1>Biblio-Tech</h1>
+        <header class="header"><div class="header-content">
+            <a class="logo" href="../index.html" aria-label="Biblio-Tech — início"><span class="logo-icon" aria-hidden="true">📚</span><h1>Biblio-Tech <span>/ biblioteca viva</span></h1></a>
+            <span class="header-note">Acervo escolar · feito para leitores</span>
+        </div></header>
+        <nav class="sidebar" aria-label="Navegação principal">
+            <ul class="nav-menu">
+                <li><a href="../index.html" class="nav-link"><img src="../../assets/icons/logo_home.png" alt="">Início</a></li>
+                <li><a href="catalogo-livros.html" class="nav-link ativo" aria-current="page"><img src="../../assets/icons/livros.png" alt="">Livros</a></li>
+                <li><a href="consulta.html" class="nav-link"><img src="../../assets/icons/setinha.png" alt="">Consulta</a></li>
+                <li><a href="usuarios-cadastrados.html" class="nav-link"><img src="../../assets/icons/usuarios.png" alt="">Usuários</a></li>
+                <li><a href="cadastro-usuarios.html" class="nav-link"><img src="../../assets/icons/cadastro.png" alt="">Cadastrar usuário</a></li>
+                <li><a href="emprestimos.html" class="nav-link"><img src="../../assets/icons/empréstimo.png" alt="">Emprestar livro</a></li>
+                <li><a href="cadastro-livros.html" class="nav-link"><img src="../../assets/icons/cadastrar-livro.png" alt="">Cadastrar livro</a></li>
+                <li><a href="devolucao.html" class="nav-link"><img src="../../assets/icons/setinha_verde.png" alt="">Devolver livro</a></li>
+            </ul>
+        </nav>
+        <div class="layout"><main class="conteudo-principal">
+            <section class="pagina-catalogo">
+                <div class="page-heading-row">
+                    <div class="titulo-secao reveal">
+                        <span class="eyebrow">Acervo · descobrir</span>
+                        <h2>Um livro chama <span class="outline-text">outro.</span></h2>
+                        <p class="subtitulo">Pesquise por título, autor ou ISBN e encontre a próxima leitura.</p>
+                    </div>
                 </div>
-            </div>
-        </header>
-
-        <!-- Main layout: Sidebar + Conteúdo -->
-        <div class="layout">
-            <!-- Navegação Lateral -->
-            <nav class="sidebar">
-                <ul class="nav-menu">
-                    <li><a href="../index.html" class="nav-link ativo"><img src="../../assets/icons/logo_home.png" alt="home" class="home-icon">Início</a></li>
-                    <li><a href="catalogo-livros.html" class="nav-link"><img src="../../assets/icons/livros.png" alt="livros" class="livros">Livros</a></li>
-                    <li><a href="consulta.html" class="nav-link"><img src="../../assets/icons/setinha.png" alt="setinha" class="setinha">Consulta</a></li>
-                    <li><a href="usuarios-cadastrados.html" class="nav-link"><img src="../../assets/icons/usuarios.png" alt="users" class="users-icon">Usuários</a></li>
-                    <li><a href="cadastro-usuarios.html" class="nav-link"><img src="../../assets/icons/cadastro.png" alt="Cadastro User" class="cad-user-icon">Cadastrar Usuário</a></li>
-                    <li><a href="emprestimos.html" class="nav-link"><img src="../../assets/icons/empréstimo.png" alt="emprestimo" class="emprestimo-icon">Emprestar Livro</a></li>
-                    <li><a href="cadastro-livros.html" class="nav-link"><img src="../../assets/icons/cadastrar-livro.png" alt="cad-livro" class="cad-ivro-icon">Cadastrar Livro</a></li>
-                    <li><a href="devolucao.html" class="nav-link"><img src="../../assets/icons/setinha_verde.png" alt="devolver-icon" class="devolver-icon">Devolver Livro</a></li>
-                </ul>
-                <button class="btn-sair">Sair</button>
-            </nav>
-
-            <!-- Conteúdo Principal -->
-            <main class="conteudo-principal">
-                <section class="pagina-catalogo">
-                    <!-- Título da página -->
-                    <div class="titulo-secao">
-                        <h2>Catálogo de Livros</h2>
-                        <p class="subtitulo">Pesquise os livros disponíveis</p>
-                    </div>
-
-                    <!-- Filtros e Busca -->
-                    <div class="filtros-container">
-                        <div class="filtro-pesquisa">
-                            <input 
-                                type="text" 
-                                id="input-busca" 
-                                class="input-pesquisa" 
-                                placeholder="Busca por título, autor ou ISBN"
-                            >
+                <div class="filtros-container reveal delay-100">
+                    <div class="filtro-pesquisa"><label class="section-caption" for="input-busca">Busca no acervo</label><input type="search" id="input-busca" class="input-pesquisa" placeholder="Título, autor ou ISBN" autocomplete="off"></div>
+                    <div class="filtro-dropdown">
+                        <button class="btn-dropdown" id="btn-categoria" type="button" aria-controls="menu-categoria">Todas as categorias <span class="dropdown-icon" aria-hidden="true">⌄</span></button>
+                        <div class="dropdown-menu" id="menu-categoria">
+                            <a href="#" class="dropdown-item selecionado" data-categoria="todas">Todas as categorias</a>
+                            <a href="#" class="dropdown-item" data-categoria="romance">Romance</a>
+                            <a href="#" class="dropdown-item" data-categoria="classicos">Clássicos</a>
+                            <a href="#" class="dropdown-item" data-categoria="ficcao">Ficção</a>
+                            <a href="#" class="dropdown-item" data-categoria="historia">História</a>
+                            <a href="#" class="dropdown-item" data-categoria="tecnico">Técnico</a>
                         </div>
-
-                        <div class="filtro-dropdown">
-                            <button class="btn-dropdown" id="btn-categoria">
-                                Todas as categorias
-                                <span class="dropdown-icon">▼</span>
-                            </button>
-                            <div class="dropdown-menu" id="menu-categoria">
-                                <a href="#" class="dropdown-item" data-categoria="todas">Todas as categorias</a>
-                                <a href="#" class="dropdown-item" data-categoria="romance">Romance</a>
-                                <a href="#" class="dropdown-item" data-categoria="classicos">Clássicos</a>
-                                <a href="#" class="dropdown-item" data-categoria="ficcao">Ficção</a>
-                                <a href="#" class="dropdown-item" data-categoria="historia">História</a>
-                                <a href="#" class="dropdown-item" data-categoria="tecnico">Técnico</a>
-                            </div>
-                        </div>
-
-                        <div class="filtro-dropdown">
-                            <button class="btn-dropdown" id="btn-disponibilidade">
-                                Disponibilidade
-                                <span class="dropdown-icon">▼</span>
-                            </button>
-                            <div class="dropdown-menu" id="menu-disponibilidade">
-                                <a href="#" class="dropdown-item" data-disponibilidade="todas">Todas</a>
-                                <a href="#" class="dropdown-item" data-disponibilidade="disponivel">Disponível</a>
-                                <a href="#" class="dropdown-item" data-disponibilidade="indisponivel">Indisponível</a>
-                            </div>
-                        </div>
-
-                        <button class="btn-buscar">Buscar</button>
                     </div>
-
-                    <hr class="divisor">
-
-                    <!-- Tabela de Resultados -->
-                    <div class="tabela-container">
-                        <table class="tabela-livros">
-                            <thead>
-                                <tr>
-                                    <th>Título</th>
-                                    <th>Autor</th>
-                                    <th>Categoria</th>
-                                    <th>Ano</th>
-                                    <th>Disponibilidade</th>
-                                </tr>
-                            </thead>
-                            <tbody id="corpo-tabela-livros">
-                                <!-- Dados serão inseridos via JavaScript -->
-                            </tbody>
-                        </table>
-                    </div>
-
-                    <!-- Paginação -->
-                    <div class="paginacao-container">
-                        <button class="btn-paginacao" id="btn-anterior">
-                            <
-                        </button>
-                        <div class="numeros-paginas" id="numeros-pagina">
-                            <!-- Números de página serão inseridos via JavaScript -->
+                    <div class="filtro-dropdown">
+                        <button class="btn-dropdown" id="btn-disponibilidade" type="button" aria-controls="menu-disponibilidade">Disponibilidade <span class="dropdown-icon" aria-hidden="true">⌄</span></button>
+                        <div class="dropdown-menu" id="menu-disponibilidade">
+                            <a href="#" class="dropdown-item selecionado" data-disponibilidade="todas">Todas</a>
+                            <a href="#" class="dropdown-item" data-disponibilidade="disponivel">Disponível</a>
+                            <a href="#" class="dropdown-item" data-disponibilidade="indisponivel">Indisponível</a>
                         </div>
-                        <button class="btn-paginacao" id="btn-proxima">
-                            >
-                        </button>
                     </div>
-                </section>
-            </main>
-        </div>
+                    <div class="filtro-acoes">
+                        <button class="btn-buscar" type="button">Buscar <span aria-hidden="true">↗</span></button>
+                        <a class="btn-beam" href="cadastro-livros.html">Adicionar livro <span aria-hidden="true">＋</span></a>
+                    </div>
+                </div>
+                <div class="section-title-row reveal delay-200"><div><span class="eyebrow">Resultados</span><h3>Livros no acervo</h3></div><p>Disponibilidade baseada nos exemplares restantes.</p></div>
+                <div class="tabela-container reveal delay-200">
+                    <table class="tabela-livros">
+                        <caption class="section-caption">Resultados da busca no catálogo</caption>
+                        <thead><tr><th scope="col">Título</th><th scope="col">Autor</th><th scope="col">Categoria</th><th scope="col">Ano</th><th scope="col">Disponibilidade</th></tr></thead>
+                        <tbody id="corpo-tabela-livros"></tbody>
+                    </table>
+                </div>
+                <div class="paginacao-container" aria-label="Paginação do catálogo">
+                    <button class="btn-paginacao" id="btn-anterior" type="button" aria-label="Página anterior">‹</button>
+                    <div class="numeros-paginas" id="numeros-pagina" aria-live="polite"></div>
+                    <button class="btn-paginacao" id="btn-proxima" type="button" aria-label="Próxima página">›</button>
+                </div>
+            </section>
+        </main></div>
+        <footer class="page-footer"><span>© Biblio-Tech · Acervo</span><a href="../index.html">Voltar ao início ↗</a></footer>
     </div>
-
-    <script src="../script.js"></script>
+    <script src="../../src/script.js"></script>
+    <script src="../ui.js"></script>
 </body>
 </html>

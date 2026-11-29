@@ -3,85 +3,54 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Biblio-Tech - Cadastrar Usuário</title>
+    <meta name="theme-color" content="#ffffff">
+    <title>Cadastrar leitor | Biblio-Tech</title>
     <link rel="stylesheet" href="../style.css">
 </head>
 <body>
     <div class="container-principal">
-        <!-- Header -->
-        <header class="header">
-            <div class="header-content">
-                <div class="logo">
-                    <span class="logo-icon">📚</span>
-                    <h1>Biblio-Tech</h1>
+        <header class="header"><div class="header-content">
+            <a class="logo" href="../index.html" aria-label="Biblio-Tech — início"><span class="logo-icon" aria-hidden="true">📚</span><h1>Biblio-Tech <span>/ biblioteca viva</span></h1></a>
+            <span class="header-note">Acervo escolar · feito para leitores</span>
+        </div></header>
+        <nav class="sidebar" aria-label="Navegação principal">
+            <ul class="nav-menu">
+                <li><a href="../index.html" class="nav-link"><img src="../../assets/icons/logo_home.png" alt="">Início</a></li>
+                <li><a href="catalogo-livros.html" class="nav-link"><img src="../../assets/icons/livros.png" alt="">Livros</a></li>
+                <li><a href="consulta.html" class="nav-link"><img src="../../assets/icons/setinha.png" alt="">Consulta</a></li>
+                <li><a href="usuarios-cadastrados.html" class="nav-link"><img src="../../assets/icons/usuarios.png" alt="">Usuários</a></li>
+                <li><a href="cadastro-usuarios.html" class="nav-link ativo" aria-current="page"><img src="../../assets/icons/cadastro.png" alt="">Cadastrar usuário</a></li>
+                <li><a href="emprestimos.html" class="nav-link"><img src="../../assets/icons/empréstimo.png" alt="">Emprestar livro</a></li>
+                <li><a href="cadastro-livros.html" class="nav-link"><img src="../../assets/icons/cadastrar-livro.png" alt="">Cadastrar livro</a></li>
+                <li><a href="devolucao.html" class="nav-link"><img src="../../assets/icons/setinha_verde.png" alt="">Devolver livro</a></li>
+            </ul>
+        </nav>
+        <div class="layout"><main class="conteudo-principal">
+            <section class="pagina-cadastro-usuarios">
+                <div class="titulo-secao reveal">
+                    <span class="eyebrow">Comunidade · novo leitor</span>
+                    <h2>Mais leitores,<br><span class="outline-text">mais mundos.</span></h2>
+                    <p class="subtitulo">Cadastre os dados do leitor para liberar o acesso aos empréstimos do acervo.</p>
                 </div>
-            </div>
-        </header>
-
-        <!-- Main layout: Sidebar + Conteúdo -->
-        <div class="layout">
-            <!-- Navegação Lateral -->
-            <nav class="sidebar">
-                <ul class="nav-menu">
-                    <li><a href="../index.html" class="nav-link ativo"><img src="../../assets/icons/logo_home.png" alt="home" class="home-icon">Início</a></li>
-                    <li><a href="catalogo-livros.html" class="nav-link"><img src="../../assets/icons/livros.png" alt="livros" class="livros">Livros</a></li>
-                    <li><a href="consulta.html" class="nav-link"><img src="../../assets/icons/setinha.png" alt="setinha" class="setinha">Consulta</a></li>
-                    <li><a href="usuarios-cadastrados.html" class="nav-link"><img src="../../assets/icons/usuarios.png" alt="users" class="users-icon">Usuários</a></li>
-                    <li><a href="cadastro-usuarios.html" class="nav-link"><img src="../../assets/icons/cadastro.png" alt="Cadastro User" class="cad-user-icon">Cadastrar Usuário</a></li>
-                    <li><a href="emprestimos.html" class="nav-link"><img src="../../assets/icons/empréstimo.png" alt="emprestimo" class="emprestimo-icon">Emprestar Livro</a></li>
-                    <li><a href="cadastro-livros.html" class="nav-link"><img src="../../assets/icons/cadastrar-livro.png" alt="cad-livro" class="cad-ivro-icon">Cadastrar Livro</a></li>
-                    <li><a href="devolucao.html" class="nav-link"><img src="../../assets/icons/setinha_verde.png" alt="devolver-icon" class="devolver-icon">Devolver Livro</a></li>
-                </ul>
-                </ul>
-                <button class="btn-sair">Sair</button>
-            </nav>
-
-            <!-- Conteúdo Principal -->
-            <main class="conteudo-principal">
-                <section class="pagina-cadastro-usuarios">
-                    <!-- Título da página -->
-                    <div class="titulo-secao">
-                        <h2>Cadastrar Usuário</h2>
-                        <p class="subtitulo">Preencha os dados do Aluno/Usuário</p>
+                <form class="formulario-cadastro-usuarios reveal delay-100" id="formulario-cadastro-usuarios" aria-describedby="cadastro-ajuda">
+                    <p id="cadastro-ajuda" class="section-caption">Todos os campos são obrigatórios. Cada e-mail pode ser cadastrado uma única vez.</p>
+                    <div class="grupo-formulario">
+                        <label for="input-nome" class="label-formulario">Nome completo</label>
+                        <input type="text" id="input-nome" class="input-formulario" placeholder="Ex.: Ana Beatriz Souza" autocomplete="name" required>
                     </div>
-
-                    <!-- Formulário -->
-                    <form class="formulario-cadastro-usuarios" id="formulario-cadastro-usuarios">
-                        <!-- Campo Nome -->
-                        <div class="grupo-formulario">
-                            <label for="input-nome" class="label-formulario">Nome</label>
-                            <input 
-                                type="text" 
-                                id="input-nome" 
-                                class="input-formulario" 
-                                placeholder="Digite o nome"
-                                required
-                            >
-                        </div>
-
-                        <!-- Campo Email -->
-                        <div class="grupo-formulario">
-                            <label for="input-email" class="label-formulario">E-mail</label>
-                            <input 
-                                type="email" 
-                                id="input-email" 
-                                class="input-formulario" 
-                                placeholder="Digite o email"
-                                required
-                            >
-                        </div>
-
-                        <!-- Botão Cadastrar -->
-                        <button type="submit" class="btn-cadastrar-usuarios" id="btn-cadastrar">Cadastrar-se</button>
-                    </form>
-
-                    <!-- Mensagem de Erro/Sucesso -->
-                    <div id="mensagem-feedback" class="mensagem-feedback" style="display: none;"></div>
-                </section>
-            </main>
-        </div>
+                    <div class="grupo-formulario">
+                        <label for="input-email" class="label-formulario">E-mail</label>
+                        <input type="email" id="input-email" class="input-formulario" placeholder="ana@biblioteca.com" autocomplete="email" required>
+                    </div>
+                    <button type="submit" class="btn-cadastrar-usuarios" id="btn-cadastrar">Cadastrar leitor <span aria-hidden="true">↗</span></button>
+                </form>
+                <div id="mensagem-feedback" class="mensagem-feedback" role="status" aria-live="polite" style="display:none"></div>
+                <p class="section-caption" style="margin-top:20px">Já faz parte da biblioteca? <a href="usuarios-cadastrados.html">Consultar leitores cadastrados</a></p>
+            </section>
+        </main></div>
+        <footer class="page-footer"><span>© Biblio-Tech · Comunidade</span><a href="../index.html">Voltar ao início ↗</a></footer>
     </div>
-
-    <script src="../script.js"></script>
+    <script src="../../src/script.js"></script>
+    <script src="../ui.js"></script>
 </body>
 </html>

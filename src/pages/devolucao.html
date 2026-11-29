@@ -3,111 +3,54 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Biblio-Tech - Devolver Livro</title>
+    <meta name="theme-color" content="#ffffff">
+    <title>Devolver livro | Biblio-Tech</title>
     <link rel="stylesheet" href="../style.css">
 </head>
 <body>
     <div class="container-principal">
-        <!-- Header -->
-        <header class="header">
-            <div class="header-content">
-                <div class="logo">
-                    <span class="logo-icon">📚</span>
-                    <h1>Biblio-Tech</h1>
+        <header class="header"><div class="header-content">
+            <a class="logo" href="../index.html" aria-label="Biblio-Tech — início"><span class="logo-icon" aria-hidden="true">📚</span><h1>Biblio-Tech <span>/ biblioteca viva</span></h1></a>
+            <span class="header-note">Acervo escolar · feito para leitores</span>
+        </div></header>
+        <nav class="sidebar" aria-label="Navegação principal">
+            <ul class="nav-menu">
+                <li><a href="../index.html" class="nav-link"><img src="../../assets/icons/logo_home.png" alt="">Início</a></li>
+                <li><a href="catalogo-livros.html" class="nav-link"><img src="../../assets/icons/livros.png" alt="">Livros</a></li>
+                <li><a href="consulta.html" class="nav-link"><img src="../../assets/icons/setinha.png" alt="">Consulta</a></li>
+                <li><a href="usuarios-cadastrados.html" class="nav-link"><img src="../../assets/icons/usuarios.png" alt="">Usuários</a></li>
+                <li><a href="cadastro-usuarios.html" class="nav-link"><img src="../../assets/icons/cadastro.png" alt="">Cadastrar usuário</a></li>
+                <li><a href="emprestimos.html" class="nav-link"><img src="../../assets/icons/empréstimo.png" alt="">Emprestar livro</a></li>
+                <li><a href="cadastro-livros.html" class="nav-link"><img src="../../assets/icons/cadastrar-livro.png" alt="">Cadastrar livro</a></li>
+                <li><a href="devolucao.html" class="nav-link ativo" aria-current="page"><img src="../../assets/icons/setinha_verde.png" alt="">Devolver livro</a></li>
+            </ul>
+        </nav>
+        <div class="layout"><main class="conteudo-principal">
+            <section class="pagina-devolucao">
+                <div class="titulo-secao reveal">
+                    <span class="eyebrow">Circulação · fechar jornada</span>
+                    <h2>Uma história volta.<br><span class="outline-text">Outra começa.</span></h2>
+                    <p class="subtitulo">Registre a devolução para atualizar a disponibilidade do exemplar e o histórico do empréstimo.</p>
                 </div>
-            </div>
-        </header>
-
-        <!-- Main layout: Sidebar + Conteúdo -->
-        <div class="layout">
-            <!-- Navegação Lateral -->
-            <nav class="sidebar">
-                <ul class="nav-menu">
-                    <li><a href="../index.html" class="nav-link ativo"><img src="../../assets/icons/logo_home.png" alt="home" class="home-icon">Início</a></li>
-                    <li><a href="catalogo-livros.html" class="nav-link"><img src="../../assets/icons/livros.png" alt="livros" class="livros">Livros</a></li>
-                    <li><a href="consulta.html" class="nav-link"><img src="../../assets/icons/setinha.png" alt="setinha" class="setinha">Consulta</a></li>
-                    <li><a href="usuarios-cadastrados.html" class="nav-link"><img src="../../assets/icons/usuarios.png" alt="users" class="users-icon">Usuários</a></li>
-                    <li><a href="cadastro-usuarios.html" class="nav-link"><img src="../../assets/icons/cadastro.png" alt="Cadastro User" class="cad-user-icon">Cadastrar Usuário</a></li>
-                    <li><a href="emprestimos.html" class="nav-link"><img src="../../assets/icons/empréstimo.png" alt="emprestimo" class="emprestimo-icon">Emprestar Livro</a></li>
-                    <li><a href="cadastro-livros.html" class="nav-link"><img src="../../assets/icons/cadastrar-livro.png" alt="cad-livro" class="cad-ivro-icon">Cadastrar Livro</a></li>
-                    <li><a href="devolucao.html" class="nav-link"><img src="../../assets/icons/setinha_verde.png" alt="devolver-icon" class="devolver-icon">Devolver Livro</a></li>
-                </ul>
-            </nav>
-
-            <!-- Conteúdo Principal -->
-            <main class="conteudo-principal">
-                <section class="pagina-devolucao">
-                    <!-- Título da página -->
-                    <div class="titulo-secao">
-                        <h2>Devolução de Livros</h2>
-                        <p class="subtitulo">Preencha os dados do livro e do aluno que está devolvendo</p>
+                <hr class="divisor-pagina">
+                <form class="formulario-devolucao reveal delay-100" id="formulario-devolucao">
+                    <div class="linha-formulario-devolucao">
+                        <div class="grupo-formulario"><label for="input-livro" class="label-formulario">Título do livro</label><input type="text" id="input-livro" class="input-formulario" placeholder="Título emprestado" required></div>
+                        <div class="grupo-formulario"><label for="input-email" class="label-formulario">E-mail do leitor</label><input type="email" id="input-email" class="input-formulario" placeholder="leitor@biblioteca.com" autocomplete="email" required></div>
                     </div>
-
-                    <!-- Divisor -->
-                    <hr class="divisor-pagina">
-
-                    <!-- Formulário -->
-                    <form class="formulario-devolucao" id="formulario-devolucao">
-                        <!-- Linha 1: Livro, Email -->
-                        <div class="linha-formulario-devolucao">
-                            <div class="grupo-formulario">
-                                <label for="input-livro" class="label-formulario">Livro</label>
-                                <input 
-                                    type="text" 
-                                    id="input-livro" 
-                                    class="input-formulario" 
-                                    placeholder="Digite o título do livro"
-                                    required
-                                >
-                            </div>
-
-                            <div class="grupo-formulario">
-                                <label for="input-email" class="label-formulario">E-mail</label>
-                                <input 
-                                    type="email" 
-                                    id="input-email" 
-                                    class="input-formulario" 
-                                    placeholder="Digite o ISBN do livro"
-                                    required
-                                >
-                            </div>
-                        </div>
-
-                        <!-- Linha 2: Data Devolução, Usuário, Botão -->
-                        <div class="linha-formulario-devolucao linha-devolucao-final">
-                            <div class="grupo-formulario">
-                                <label for="input-data-devolucao" class="label-formulario">Data Devolução</label>
-                                <input 
-                                    type="text" 
-                                    id="input-data-devolucao" 
-                                    class="input-formulario" 
-                                    placeholder="Digite a Editora do livro"
-                                    required
-                                >
-                            </div>
-
-                            <div class="grupo-formulario">
-                                <label for="input-usuario" class="label-formulario">Usuário</label>
-                                <input 
-                                    type="text" 
-                                    id="input-usuario" 
-                                    class="input-formulario" 
-                                    placeholder="Digite o autor do livro"
-                                    required
-                                >
-                            </div>
-
-                            <button type="submit" class="btn-devolver-livro">Devolver Livro</button>
-                        </div>
-                    </form>
-
-                    <!-- Mensagem de Erro/Sucesso -->
-                    <div id="mensagem-feedback" class="mensagem-feedback" style="display: none;"></div>
-                </section>
-            </main>
-        </div>
+                    <div class="linha-formulario-devolucao linha-devolucao-final">
+                        <div class="grupo-formulario"><label for="input-data-devolucao" class="label-formulario">Data da devolução</label><input type="text" id="input-data-devolucao" class="input-formulario" placeholder="DD/MM/AAAA" inputmode="numeric" required></div>
+                        <div class="grupo-formulario"><label for="input-usuario" class="label-formulario">Nome do leitor</label><input type="text" id="input-usuario" class="input-formulario" placeholder="Nome cadastrado" autocomplete="name" required></div>
+                        <button type="submit" class="btn-devolver-livro">Confirmar devolução <span aria-hidden="true">↗</span></button>
+                    </div>
+                </form>
+                <div id="mensagem-feedback" class="mensagem-feedback" role="status" aria-live="polite" style="display:none"></div>
+                <p class="section-caption" style="margin-top:18px">Apenas empréstimos ativos podem ser devolvidos. Atrasos são registrados a partir da data informada.</p>
+            </section>
+        </main></div>
+        <footer class="page-footer"><span>© Biblio-Tech · Circulação</span><a href="emprestimos.html">Registrar empréstimo ↗</a></footer>
     </div>
-
-    <script src="../script.js"></script>
+    <script src="../../src/script.js"></script>
+    <script src="../ui.js"></script>
 </body>
 </html>

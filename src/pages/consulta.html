@@ -3,88 +3,60 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Relatórios - Biblio-Tech</title>
+    <meta name="theme-color" content="#ffffff">
+    <title>Relatórios | Biblio-Tech</title>
     <link rel="stylesheet" href="../style.css">
-    <style>
-        /* Estilos para Relatórios */
-        .relatorio-secao {
-            margin-bottom: 30px;
-        }
-
-        .titulo-relatorio {
-            margin-bottom: 20px;
-            color: #111111;
-            font-size: 20px;
-            font-weight: 700;
-        }
-    </style>
 </head>
 <body>
     <div class="container-principal">
-        <!-- HEADER / LOGO -->
-        <header class="header">
-            <div class="header-content">
-                <div class="logo">
-                    <span class="logo-icon">📚</span>
-                    <h1>Biblio-Tech</h1>
+        <header class="header"><div class="header-content">
+            <a class="logo" href="../index.html" aria-label="Biblio-Tech — início"><span class="logo-icon" aria-hidden="true">📚</span><h1>Biblio-Tech <span>/ biblioteca viva</span></h1></a>
+            <span class="header-note">Acervo escolar · feito para leitores</span>
+        </div></header>
+        <nav class="sidebar" aria-label="Navegação principal">
+            <ul class="nav-menu">
+                <li><a href="../index.html" class="nav-link"><img src="../../assets/icons/logo_home.png" alt="">Início</a></li>
+                <li><a href="catalogo-livros.html" class="nav-link"><img src="../../assets/icons/livros.png" alt="">Livros</a></li>
+                <li><a href="consulta.html" class="nav-link ativo" aria-current="page"><img src="../../assets/icons/setinha.png" alt="">Consulta</a></li>
+                <li><a href="usuarios-cadastrados.html" class="nav-link"><img src="../../assets/icons/usuarios.png" alt="">Usuários</a></li>
+                <li><a href="cadastro-usuarios.html" class="nav-link"><img src="../../assets/icons/cadastro.png" alt="">Cadastrar usuário</a></li>
+                <li><a href="emprestimos.html" class="nav-link"><img src="../../assets/icons/empréstimo.png" alt="">Emprestar livro</a></li>
+                <li><a href="cadastro-livros.html" class="nav-link"><img src="../../assets/icons/cadastrar-livro.png" alt="">Cadastrar livro</a></li>
+                <li><a href="devolucao.html" class="nav-link"><img src="../../assets/icons/setinha_verde.png" alt="">Devolver livro</a></li>
+            </ul>
+        </nav>
+        <div class="layout"><main class="conteudo-principal">
+            <section class="relatorio-secao">
+                <div class="titulo-secao reveal">
+                    <span class="eyebrow">Biblioteca · atividade</span>
+                    <h2>O conhecimento <span class="outline-text">circula.</span></h2>
+                    <p class="subtitulo">Acompanhe empréstimos, leitores ativos e devoluções em atraso.</p>
                 </div>
-            </div>
-        </header>
-
-        <!-- LAYOUT PRINCIPAL -->
-        <div class="layout">
-            <!-- SIDEBAR -->
-            <nav class="sidebar">
-                <ul class="nav-menu">
-                    <li><a href="../index.html" class="nav-link ativo"><img src="../../assets/icons/logo_home.png" alt="home" class="home-icon">Início</a></li>
-                    <li><a href="catalogo-livros.html" class="nav-link"><img src="../../assets/icons/livros.png" alt="livros" class="livros">Livros</a></li>
-                    <li><a href="consulta.html" class="nav-link"><img src="../../assets/icons/setinha.png" alt="setinha" class="setinha">Consulta</a></li>
-                    <li><a href="usuarios-cadastrados.html" class="nav-link"><img src="../../assets/icons/usuarios.png" alt="users" class="users-icon">Usuários</a></li>
-                    <li><a href="cadastro-usuarios.html" class="nav-link"><img src="../../assets/icons/cadastro.png" alt="Cadastro User" class="cad-user-icon">Cadastrar Usuário</a></li>
-                    <li><a href="emprestimos.html" class="nav-link"><img src="../../assets/icons/empréstimo.png" alt="emprestimo" class="emprestimo-icon">Emprestar Livro</a></li>
-                    <li><a href="cadastro-livros.html" class="nav-link"><img src="../../assets/icons/cadastrar-livro.png" alt="cad-livro" class="cad-ivro-icon">Cadastrar Livro</a></li>
-                    <li><a href="devolucao.html" class="nav-link"><img src="../../assets/icons/setinha_verde.png" alt="devolver-icon" class="devolver-icon">Devolver Livro</a></li>
-                </ul>
-                <button class="btn-sair">Sair</button>
-            </nav>
-
-            <!-- CONTEÚDO PRINCIPAL -->
-            <main class="conteudo-principal">
-                <!-- TÍTULO DA PÁGINA -->
-                <section class="titulo-secao">
-                    <h2>Relatórios</h2>
-                    <p class="subtitulo">Visualize as estatísticas da biblioteca</p>
-                </section>
-
-                <!-- RELATÓRIO GERAL -->
-                <section class="relatorio-secao">
-                    <h3 class="titulo-relatorio">Relatório Geral</h3>
-
-                    <!-- CARDS DE MÉTRICAS -->
-                    <div class="cards-metricas">
-                        <div class="card">
-                            <div class="card-icon">📖</div>
-                            <div class="card-numero">37</div>
-                            <div class="card-label">Total de Empréstimos</div>
-                        </div>
-
-                        <div class="card">
-                            <div class="card-icon">↔️</div>
-                            <div class="card-numero">18</div>
-                            <div class="card-label">Usuários Ativos</div>
-                        </div>
-
-                        <div class="card">
-                            <div class="card-icon" style="color: #d32f2f;">⏰</div>
-                            <div class="card-numero" style="color: #d32f2f;">12</div>
-                            <div class="card-label">Atrasos Registrados</div>
-                        </div>
-                    </div>
-                </section>
-            </main>
-        </div>
+                <h3 class="titulo-relatorio reveal delay-100">Visão geral do acervo</h3>
+                <div class="cards-metricas cards-metricas-relatorio reveal delay-200" aria-label="Indicadores gerais">
+                    <article class="card-relatorio">
+                        <div class="card-header-relatorio"><span class="card-icon-relatorio" aria-hidden="true">📖</span><span class="card-label-relatorio">Total de empréstimos</span></div>
+                        <div class="card-numero card-numero-relatorio">0</div>
+                    </article>
+                    <article class="card-relatorio">
+                        <div class="card-header-relatorio"><span class="card-icon-relatorio" aria-hidden="true">♧</span><span class="card-label-relatorio">Leitores com empréstimo ativo</span></div>
+                        <div class="card-numero card-numero-relatorio">0</div>
+                    </article>
+                    <article class="card-relatorio">
+                        <div class="card-header-relatorio"><span class="card-icon-relatorio" aria-hidden="true">◷</span><span class="card-label-relatorio">Atrasos registrados</span></div>
+                        <div class="card-numero card-numero-relatorio-destaque">0</div>
+                    </article>
+                </div>
+                <div class="section-divider"></div>
+                <div class="section-title-row reveal delay-300">
+                    <div><span class="eyebrow">Como ler estes números</span><h3>Indicadores de circulação</h3></div>
+                </div>
+                <div class="component-note reveal delay-300">Os números são calculados a partir dos registros atuais: empréstimos totais incluem ativos e devolvidos; leitores ativos são pessoas com ao menos um empréstimo em andamento; atrasos contam devoluções feitas após a data prevista.</div>
+            </section>
+        </main></div>
+        <footer class="page-footer"><span>© Biblio-Tech · Relatórios</span><a href="../index.html">Voltar ao início ↗</a></footer>
     </div>
-
-    <script src="../script.js"></script>
+    <script src="../../src/script.js"></script>
+    <script src="../ui.js"></script>
 </body>
 </html>

@@ -3,96 +3,66 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Biblio-Tech - Usuários Cadastrados</title>
+    <meta name="theme-color" content="#ffffff">
+    <title>Leitores cadastrados | Biblio-Tech</title>
     <link rel="stylesheet" href="../style.css">
 </head>
 <body>
     <div class="container-principal">
-        <!-- Header -->
-        <header class="header">
-            <div class="header-content">
-                <div class="logo">
-                    <span class="logo-icon">📚</span>
-                    <h1>Biblio-Tech</h1>
-                </div>
-            </div>
-        </header>
-
-        <!-- Main layout: Sidebar + Conteúdo -->
-        <div class="layout">
-            <!-- Navegação Lateral -->
-            <nav class="sidebar">
-                <ul class="nav-menu">
-                    <li><a href="../index.html" class="nav-link ativo"><img src="../../assets/icons/logo_home.png" alt="home" class="home-icon">Início</a></li>
-                    <li><a href="catalogo-livros.html" class="nav-link"><img src="../../assets/icons/livros.png" alt="livros" class="livros">Livros</a></li>
-                    <li><a href="consulta.html" class="nav-link"><img src="../../assets/icons/setinha.png" alt="setinha" class="setinha">Consulta</a></li>
-                    <li><a href="usuarios-cadastrados.html" class="nav-link"><img src="../../assets/icons/usuarios.png" alt="users" class="users-icon">Usuários</a></li>
-                    <li><a href="cadastro-usuarios.html" class="nav-link"><img src="../../assets/icons/cadastro.png" alt="Cadastro User" class="cad-user-icon">Cadastrar Usuário</a></li>
-                    <li><a href="emprestimos.html" class="nav-link"><img src="../../assets/icons/empréstimo.png" alt="emprestimo" class="emprestimo-icon">Emprestar Livro</a></li>
-                    <li><a href="cadastro-livros.html" class="nav-link"><img src="../../assets/icons/cadastrar-livro.png" alt="cad-livro" class="cad-ivro-icon">Cadastrar Livro</a></li>
-                    <li><a href="devolucao.html" class="nav-link"><img src="../../assets/icons/setinha_verde.png" alt="devolver-icon" class="devolver-icon">Devolver Livro</a></li>
-                </ul>
-                </ul>
-                <button class="btn-sair">Sair</button>
-            </nav>
-
-            <!-- Conteúdo Principal -->
-            <main class="conteudo-principal">
-                <section class="pagina-usuarios">
-                    <!-- Título da página -->
-                    <div class="titulo-secao">
-                        <h2>Usuários Cadastrados</h2>
-                        <p class="subtitulo">Visualize os usuários cadastrados</p>
+        <header class="header"><div class="header-content">
+            <a class="logo" href="../index.html" aria-label="Biblio-Tech — início"><span class="logo-icon" aria-hidden="true">📚</span><h1>Biblio-Tech <span>/ biblioteca viva</span></h1></a>
+            <span class="header-note">Acervo escolar · feito para leitores</span>
+        </div></header>
+        <nav class="sidebar" aria-label="Navegação principal">
+            <ul class="nav-menu">
+                <li><a href="../index.html" class="nav-link"><img src="../../assets/icons/logo_home.png" alt="">Início</a></li>
+                <li><a href="catalogo-livros.html" class="nav-link"><img src="../../assets/icons/livros.png" alt="">Livros</a></li>
+                <li><a href="consulta.html" class="nav-link"><img src="../../assets/icons/setinha.png" alt="">Consulta</a></li>
+                <li><a href="usuarios-cadastrados.html" class="nav-link ativo" aria-current="page"><img src="../../assets/icons/usuarios.png" alt="">Usuários</a></li>
+                <li><a href="cadastro-usuarios.html" class="nav-link"><img src="../../assets/icons/cadastro.png" alt="">Cadastrar usuário</a></li>
+                <li><a href="emprestimos.html" class="nav-link"><img src="../../assets/icons/empréstimo.png" alt="">Emprestar livro</a></li>
+                <li><a href="cadastro-livros.html" class="nav-link"><img src="../../assets/icons/cadastrar-livro.png" alt="">Cadastrar livro</a></li>
+                <li><a href="devolucao.html" class="nav-link"><img src="../../assets/icons/setinha_verde.png" alt="">Devolver livro</a></li>
+            </ul>
+        </nav>
+        <div class="layout"><main class="conteudo-principal">
+            <section class="pagina-usuarios">
+                <div class="page-heading-row">
+                    <div class="titulo-secao reveal">
+                        <span class="eyebrow">Comunidade · leitores</span>
+                        <h2>Quem lê, <span class="outline-text">pertence.</span></h2>
+                        <p class="subtitulo">Consulte os leitores cadastrados e encontre uma pessoa pelo nome.</p>
                     </div>
-
-                    <!-- Filtro e Busca -->
-                    <section class="filtro-usuarios">
-                        <div class="filtro-usuarios-container">
-                            <div class="input-pesquisa-usuarios-wrapper">
-                                <span class="icon-pesquisa">🔍</span>
-                                <input 
-                                    type="text" 
-                                    id="input-pesquisa-usuarios" 
-                                    class="input-pesquisa-usuarios" 
-                                    placeholder="Pesquisar usuário"
-                                >
-                            </div>
-                            <button class="btn-buscar-usuarios">Buscar</button>
+                </div>
+                <section class="filtro-usuarios reveal delay-100" aria-label="Pesquisar leitores">
+                    <div class="filtro-usuarios-container">
+                        <div class="input-pesquisa-usuarios-wrapper">
+                            <span class="icon-pesquisa" aria-hidden="true">⌕</span>
+                            <label class="section-caption" for="input-pesquisa-usuarios">Buscar por nome</label>
+                            <input type="search" id="input-pesquisa-usuarios" class="input-pesquisa-usuarios" placeholder="Digite o nome do leitor" autocomplete="off">
                         </div>
-                    </section>
-
-                    <!-- Tabela de Usuários -->
-                    <section class="tabela-usuarios-container">
-                        <table class="tabela-usuarios">
-                            <thead>
-                                <tr>
-                                    <th>Nome</th>
-                                    <th>Email</th>
-                                </tr>
-                            </thead>
-                            <tbody id="corpo-tabela-usuarios">
-                                <!-- Dados serão inseridos via JavaScript -->
-                            </tbody>
-                        </table>
-                    </section>
-
-                    <!-- Paginação -->
-                    <section class="paginacao-usuarios">
-                        <button class="btn-paginacao-usuarios" id="btn-anterior-usuarios">
-                            <
-                        </button>
-                        <div class="numeros-pagina-usuarios" id="numeros-pagina-usuarios">
-                            <!-- Números de página serão inseridos via JavaScript -->
-                        </div>
-                        <button class="btn-paginacao-usuarios" id="btn-proxima-usuarios">
-                            >
-                        </button>
-                    </section>
+                        <button class="btn-buscar-usuarios" type="button">Buscar <span aria-hidden="true">↗</span></button>
+                        <a class="btn-beam" href="cadastro-usuarios.html">Cadastrar leitor <span aria-hidden="true">＋</span></a>
+                    </div>
                 </section>
-            </main>
-        </div>
+                <div class="section-title-row reveal delay-200"><div><span class="eyebrow">Cadastro</span><h3>Leitores registrados</h3></div></div>
+                <section class="tabela-usuarios-container reveal delay-200">
+                    <table class="tabela-usuarios">
+                        <caption class="section-caption">Lista de leitores cadastrados</caption>
+                        <thead><tr><th scope="col">Nome</th><th scope="col">E-mail</th></tr></thead>
+                        <tbody id="corpo-tabela-usuarios"></tbody>
+                    </table>
+                </section>
+                <section class="paginacao-usuarios" aria-label="Paginação de leitores">
+                    <button class="btn-paginacao-usuarios" id="btn-anterior-usuarios" type="button" aria-label="Página anterior">‹</button>
+                    <div class="numeros-pagina-usuarios" id="numeros-pagina-usuarios" aria-live="polite"></div>
+                    <button class="btn-paginacao-usuarios" id="btn-proxima-usuarios" type="button" aria-label="Próxima página">›</button>
+                </section>
+            </section>
+        </main></div>
+        <footer class="page-footer"><span>© Biblio-Tech · Leitores</span><a href="../index.html">Voltar ao início ↗</a></footer>
     </div>
-
-    <script src="../script.js"></script>
+    <script src="../../src/script.js"></script>
+    <script src="../ui.js"></script>
 </body>
 </html>

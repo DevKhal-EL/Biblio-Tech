@@ -1,96 +1,95 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Biblio-Tech</title>
+    <meta name="theme-color" content="#ffffff">
+    <meta name="description" content="Biblio-Tech — descubra livros, acompanhe empréstimos e cuide do acervo da biblioteca.">
+    <title>Início | Biblio-Tech</title>
     <link rel="stylesheet" href="style.css">
-</head>   
-
-
+</head>
 <body>
     <div class="container-principal">
-        <!-- Header -->
         <header class="header">
             <div class="header-content">
-                <div class="logo">
-                    <span class="logo-icon">📚</span>
-                    <h1>Biblio-Tech</h1>
-                </div>
+                <a class="logo" href="index.html" aria-label="Biblio-Tech — início">
+                    <span class="logo-icon" aria-hidden="true">📚</span>
+                    <h1>Biblio-Tech <span>/ biblioteca viva</span></h1>
+                </a>
+                <span class="header-note">Acervo escolar · feito para leitores</span>
             </div>
         </header>
+        <nav class="sidebar" aria-label="Navegação principal">
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link ativo" aria-current="page"><img src="../assets/icons/logo_home.png" alt="">Início</a></li>
+                <li><a href="pages/catalogo-livros.html" class="nav-link"><img src="../assets/icons/livros.png" alt="">Livros</a></li>
+                <li><a href="pages/consulta.html" class="nav-link"><img src="../assets/icons/setinha.png" alt="">Consulta</a></li>
+                <li><a href="pages/usuarios-cadastrados.html" class="nav-link"><img src="../assets/icons/usuarios.png" alt="">Usuários</a></li>
+                <li><a href="pages/cadastro-usuarios.html" class="nav-link"><img src="../assets/icons/cadastro.png" alt="">Cadastrar usuário</a></li>
+                <li><a href="pages/emprestimos.html" class="nav-link"><img src="../assets/icons/empréstimo.png" alt="">Emprestar livro</a></li>
+                <li><a href="pages/cadastro-livros.html" class="nav-link"><img src="../assets/icons/cadastrar-livro.png" alt="">Cadastrar livro</a></li>
+                <li><a href="pages/devolucao.html" class="nav-link"><img src="../assets/icons/setinha_verde.png" alt="">Devolver livro</a></li>
+            </ul>
+        </nav>
 
-        <!-- Main layout: Sidebar + Conteúdo -->
         <div class="layout">
-            <!-- Navegação Lateral -->
-            <nav class="sidebar">
-                <ul class="nav-menu">
-                    <li><a href="index.html" class="nav-link ativo"><img src="../assets/icons/logo_home.png" alt="home" class="home-icon">Início</a></li>
-                    <li><a href="pages/catalogo-livros.html" class="nav-link"><img src="../assets/icons/livros.png" alt="livros" class="livros">Livros</a></li>
-                    <li><a href="pages/consulta.html" class="nav-link"><img src="../assets/icons/setinha.png" alt="setinha" class="setinha">Consulta</a></li>
-                    <li><a href="pages/usuarios-cadastrados.html" class="nav-link"><img src="../assets/icons/usuarios.png" alt="users" class="users-icon">Usuários</a></li>
-                    <li><a href="pages/cadastro-usuarios.html" class="nav-link"><img src="../assets/icons/cadastro.png" alt="Cadastro User" class="cad-user-icon">Cadastrar Usuário</a></li>
-                    <li><a href="pages/emprestimos.html" class="nav-link"><img src="../assets/icons/empréstimo.png" alt="emprestimo" class="emprestimo-icon">Emprestar Livro</a></li>
-                    <li><a href="pages/cadastro-livros.html" class="nav-link"><img src="../assets/icons/cadastrar-livro.png" alt="cad-livro" class="cad-ivro-icon">Cadastrar Livro</a></li>
-                    <li><a href="pages/devolucao.html" class="nav-link"><img src="../assets/icons/setinha_verde.png" alt="devolver-icon" class="devolver-icon">Devolver Livro</a></li>
-                </ul>
-                <button class="btn-sair"><img src="../assets/icons/sair.png">Sair</button>
-            </nav>
-
-            <!-- Conteúdo Principal -->
             <main class="conteudo-principal">
                 <section class="pagina-inicio">
-                    <!-- Título da página -->
-                    <div class="titulo-secao">
-                        <h2>Início</h2>
-                        <p class="subtitulo">Bem-vindo a sua Biblio-Tech!</p>
+                    <section class="inicio-hero reveal" aria-labelledby="inicio-title">
+                        <div class="inicio-hero-copy">
+                            <span class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Acervo aberto, ideias em movimento</span>
+                            <h2 id="inicio-title">Histórias que encontram <em>leitores.</em></h2>
+                            <p class="inicio-hero-description">Um lugar para descobrir seu próximo livro, acompanhar cada empréstimo e manter o conhecimento circulando.</p>
+                            <div class="button-row">
+                                <a class="btn-beam" href="pages/catalogo-livros.html">Explorar o catálogo <span aria-hidden="true">↗</span></a>
+                                <a class="btn-secondary" href="pages/emprestimos.html">Registrar empréstimo</a>
+                            </div>
+                        </div>
+                        <figure class="inicio-hero-art">
+                            <img src="../assets-design/templates/digital-architect.aura.build/assets/c7fa69dd-d7fb-48f2-a866-ef3663_f6b789593f38.webp" alt="Espaço arquitetônico tranquilo, iluminado por luz natural">
+                            <figcaption class="inicio-hero-art-caption"><span>Uma pausa entre páginas</span><strong>Descubra outro mundo.</strong></figcaption>
+                        </figure>
+                    </section>
+
+                    <div class="section-title-row reveal delay-100">
+                        <div><span class="eyebrow">Visão geral</span><h3>O acervo em movimento</h3></div>
+                        <p>Indicadores atualizados a partir dos registros da biblioteca.</p>
                     </div>
-
-                    <!-- Cards de Métricas -->
-                    <section class="cards-metricas">
+                    <section class="cards-metricas reveal delay-200" aria-label="Indicadores da biblioteca">
                         <article class="card">
-                            <div class="card-icon">📖</div>
+                            <div class="card-icon" aria-hidden="true">📖</div>
                             <div class="card-numero" id="total-livros">0</div>
-                            <div class="card-label">Livros Cadastrados</div>
+                            <div class="card-label">Livros cadastrados</div>
                         </article>
-
                         <article class="card">
-                            <div class="card-icon">↔️</div>
+                            <div class="card-icon" aria-hidden="true">↔</div>
                             <div class="card-numero" id="emprestimos-ativos">0</div>
-                            <div class="card-label">Empréstimos Ativos</div>
+                            <div class="card-label">Empréstimos ativos</div>
                         </article>
-
                         <article class="card">
-                            <div class="card-icon">👥</div>
+                            <div class="card-icon" aria-hidden="true">♧</div>
                             <div class="card-numero" id="total-usuarios">0</div>
-                            <div class="card-label">Usuários Cadastrados</div>
+                            <div class="card-label">Leitores cadastrados</div>
                         </article>
                     </section>
 
-                    <!-- Tabela de Empréstimos Recentes -->
-                    <section class="emprestimos-recentes">
-                        <h3>Empréstimos Recentes</h3>
+                    <section class="emprestimos-recentes reveal delay-300" aria-labelledby="emprestimos-recentes-titulo">
+                        <div class="section-title-row">
+                            <div><span class="eyebrow">Atividade</span><h3 id="emprestimos-recentes-titulo">Empréstimos recentes</h3></div>
+                            <a class="btn-secondary" href="pages/consulta.html">Ver relatórios <span aria-hidden="true">↗</span></a>
+                        </div>
                         <table class="tabela-emprestimos">
-                            <thead>
-                                <tr>
-                                    <th>Livro</th>
-                                    <th>Usuário</th>
-                                    <th>Data Empréstimo</th>
-                                    <th>Data Devolução</th>
-                                    <th>Status</th>
-                                </tr>
-                            </thead>
-                            <tbody id="corpo-tabela-emprestimos">
-                                <!-- Dados serão inseridos via JavaScript -->
-                            </tbody>
+                            <caption class="section-caption">Histórico mais recente de circulação de livros</caption>
+                            <thead><tr><th scope="col">Livro</th><th scope="col">Leitor</th><th scope="col">Data de empréstimo</th><th scope="col">Data de devolução</th><th scope="col">Status</th></tr></thead>
+                            <tbody id="corpo-tabela-emprestimos"></tbody>
                         </table>
                     </section>
                 </section>
             </main>
         </div>
+        <footer class="page-footer"><span>© Biblio-Tech · Biblioteca viva</span><a href="pages/catalogo-livros.html">Descobrir o acervo ↗</a></footer>
     </div>
-
-    <script src="script.js"></script>
+    <script src="../src/script.js"></script>
+    <script src="ui.js"></script>
 </body>
 </html>

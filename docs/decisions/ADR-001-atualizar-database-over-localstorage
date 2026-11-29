@@ -2,15 +2,15 @@
 
 ## Contexto
 
-Durante o desenvolvimento da página de cadastro, foi considerada a utilização do `localStorage` para armazenar os dados preenchidos pelo usuário.
+Durante o desenvolvimento das páginas de cadastro de usuário e de livros, foi considerada a utilização do `localStorage` para armazenar os dados preenchidos pelo usuário.
 
-Entretanto, o objetivo do projeto é trabalhar com persistência de dados utilizando um banco de dados SQL, integrado ao backend.
+Porém, por motivos acadêmicos agora o objetivo do projeto é trabalhar com persistência de dados utilizando um banco de dados SQL, integrado ao backend.
 
 ## Decisão
 
 Não utilizar `localStorage` como solução de armazenamento dos cadastros.
 
-Os dados deverão ser enviados pelo frontend ao backend, que será responsável por realizar as operações no banco de dados.
+Os dados deverão ser enviados pelo frontend ao backend, que será responsável por realizar as operações no banco de dados em MYSQL.
 
 ## Consequências
 

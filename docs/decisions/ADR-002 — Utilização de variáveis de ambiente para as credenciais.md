@@ -34,8 +34,7 @@ O arquivo `.env` não deve ser versionado. Cada pessoa que clonar o projeto deve
 - As credenciais deixam de ficar diretamente declaradas no código.
 - O projeto pode ser utilizado com diferentes configurações de banco de dados.
 - É necessário manter o `.env` fora do versionamento.
-- Um arquivo `.env.example` poderá disponibilizar um modelo de configuração sem expor credenciais reais.
-
+- 
 ## Referência
 
 - `src/backend/connectionDB.js`
